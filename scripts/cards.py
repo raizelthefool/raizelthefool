@@ -58,7 +58,22 @@ def render(stats, days, image):
     blue = "#46659a"
     cur, best = streaks(days)
     total = sum(days.values())
-    s = [box(1, 1, 488, 258), box(511, 1, 488, 258), box(1, 281, 998, 278, "#24306b")]
+    s = [box(1, 1, 488, 258), box(511, 1, 488, 258), box(1, 281, 998, 278, "url(#activityGradient)")]
+    s.append(
+        '<g clip-path="url(#activityClip)">'
+        '<path d="M0 390 C145 350 235 430 385 392 S650 350 790 392 S925 425 1000 380 V560 H0Z" fill="#42c5e8" opacity=".11"/>'
+        '<path d="M0 438 C155 398 270 470 430 432 S690 397 835 438 S940 460 1000 425 V560 H0Z" fill="#78e8f2" opacity=".09"/>'
+        '<path d="M0 485 C170 450 280 515 450 480 S720 450 860 486 S950 510 1000 478 V560 H0Z" fill="#2a9ed4" opacity=".16"/>'
+        '<g fill="#d9fbff" opacity=".22">'
+        '<circle cx="126" cy="378" r="5"/><circle cx="286" cy="427" r="3"/>'
+        '<circle cx="462" cy="386" r="4"/><circle cx="620" cy="455" r="5"/>'
+        '<circle cx="812" cy="382" r="3"/><circle cx="923" cy="447" r="4"/>'
+        '</g>'
+        '<g fill="none" stroke="#d9fbff" stroke-width="1.5" opacity=".28">'
+        '<circle cx="205" cy="468" r="8"/><circle cx="535" cy="405" r="7"/>'
+        '<circle cx="740" cy="478" r="9"/><circle cx="884" cy="365" r="6"/>'
+        '</g></g>'
+    )
     s.append(f'<image x="240" y="12" width="236" height="236" href="data:image/jpeg;base64,{image}"/>')
     s.append(text(28, 40, f"{USER}&#8217;s GitHub Stats", 20, blue, bold=True))
     rows = [("Total contributions", total)] + stats
@@ -82,8 +97,18 @@ def render(stats, days, image):
     s.append(f'<polyline points="{line}" fill="none" stroke="#6fd3ff" stroke-width="2.5"/>')
     for i in (0, 7, 14, 21, 29):
         s.append(text(f"{pts[i][0]:.0f}", 532, last[i].strftime("%b %d"), 12, "#c9d6ff", "middle"))
+    defs = (
+        '<defs>'
+        '<linearGradient id="activityGradient" x1="0" y1="0" x2="1" y2="1">'
+        '<stop offset="0%" stop-color="#101b49"/>'
+        '<stop offset="58%" stop-color="#17487a"/>'
+        '<stop offset="100%" stop-color="#146b86"/>'
+        '</linearGradient>'
+        '<clipPath id="activityClip"><rect x="1" y="281" width="998" height="278" rx="18"/></clipPath>'
+        '</defs>'
+    )
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" '
-            'font-family="Segoe UI, Ubuntu, sans-serif">' + "".join(s) + "</svg>")
+            'font-family="Segoe UI, Ubuntu, sans-serif">' + defs + "".join(s) + "</svg>")
 
 if __name__ == "__main__":
     with open("img/furina.jpg", "rb") as f:
