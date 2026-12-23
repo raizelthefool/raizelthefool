@@ -51,14 +51,14 @@ def text(x, y, s, size=14, color="#4a5568", anchor="start", bold=False):
     w = ' font-weight="600"' if bold else ""
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" text-anchor="{anchor}"{w}>{s}</text>'
 
-def box(x, y, w, h):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="#fff" stroke="#cbd8ee"/>'
+def box(x, y, w, h, fill="#fff"):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="{fill}" stroke="#cbd8ee"/>'
 
 def render(stats, days, image):
     blue = "#46659a"
     cur, best = streaks(days)
     total = sum(days.values())
-    s = [box(1, 1, 488, 258), box(511, 1, 488, 258), box(1, 281, 998, 278)]
+    s = [box(1, 1, 488, 258), box(511, 1, 488, 258), box(1, 281, 998, 278, "#24306b")]
     s.append(f'<image x="240" y="12" width="236" height="236" href="data:image/jpeg;base64,{image}"/>')
     s.append(text(28, 40, f"{USER}&#8217;s GitHub Stats", 20, blue, bold=True))
     rows = [("Total contributions", total)] + stats
@@ -75,13 +75,13 @@ def render(stats, days, image):
     top = max(max(vals), 4)
     pts = [(60 + i * 910 / 29, 505 - v / top * 160) for i, v in enumerate(vals)]
     line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-    s.append(text(28, 320, "Contribution Activity", 20, blue, bold=True))
-    s.append(text(972, 320, f"{sum(vals):,} in the last 30 days", anchor="end"))
-    s += [text(45, 510, "0", 12, anchor="end"), text(45, 350, top, 12, anchor="end")]
-    s.append(f'<polygon points="60,505 {line} 970,505" fill="#8ba9d6" opacity=".18"/>')
-    s.append(f'<polyline points="{line}" fill="none" stroke="#8ba9d6" stroke-width="2.5"/>')
+    s.append(text(28, 320, "Contribution Activity", 20, "#ffffff", bold=True))
+    s.append(text(972, 320, f"{sum(vals):,} in the last 30 days", color="#c9d6ff", anchor="end"))
+    s += [text(45, 510, "0", 12, "#c9d6ff", "end"), text(45, 350, top, 12, "#c9d6ff", "end")]
+    s.append(f'<polygon points="60,505 {line} 970,505" fill="#6fd3ff" opacity=".18"/>')
+    s.append(f'<polyline points="{line}" fill="none" stroke="#6fd3ff" stroke-width="2.5"/>')
     for i in (0, 7, 14, 21, 29):
-        s.append(text(f"{pts[i][0]:.0f}", 532, last[i].strftime("%b %d"), 12, anchor="middle"))
+        s.append(text(f"{pts[i][0]:.0f}", 532, last[i].strftime("%b %d"), 12, "#c9d6ff", "middle"))
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" '
             'font-family="Segoe UI, Ubuntu, sans-serif">' + "".join(s) + "</svg>")
 
