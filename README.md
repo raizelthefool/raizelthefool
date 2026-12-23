@@ -1,29 +1,29 @@
-## Hi there 👋
+<h2 align="center">Hi there, I'm Rizal 👋</h2>
 
 ![raizel](<img/github-header-banner (1).png>)
 
-<!--
-**raizelthefool/raizelthefool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center"><b>Computer Science Student | Lifelong Learner</b></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a CS student with a growing interest in system programming, exploring how software works under the hood and building a strong foundation through hands-on projects.
 
-**Computer Science Student | Lifelong Learner**
+---
 
-I am a CS student currently figuring out the world of software development and artificial intelligence. I'm using my time at university to build a strong foundation in programming and get hands-on with real-world projects.
+### Skills
+<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green" /><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 
-##### Skills
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green" />
+---
 
-##### Connect with me
+### Connect with me
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rizalsyakiruddin) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muchammadrizalsyakiruddin/)
+---
+
+### GitHub Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=raizelthefool&show_icons=true&theme=tokyonight" height="170" alt="GitHub stats" />
+  <img src="./img/furina.jpg" height="170" alt="Furina" />
+  <img src="https://streak-stats.demolab.com?user=raizelthefool&theme=tokyonight" height="170" alt="GitHub streak" />
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raizelthefool&theme=tokyo-night&area=true" width="100%" alt="Contribution graph" />
